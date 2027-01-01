@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       nitro-patcher:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.2.1
+        version: 1.2.1
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1471,8 +1471,8 @@ packages:
       picomatch:
         optional: true
 
-  fflate@0.8.3:
-    resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
 
   file-entry-cache@11.1.7:
     resolution: {integrity: sha512-aSZGs82wJcgA4Glc/SYnd93U8Odp/p2NhksStVjstLTS4aqKShQ2MKP13iE+yVibPCAhr/kePUSceis7dcSs3A==}
@@ -2077,13 +2077,13 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  nitro-patcher@1.2.0:
-    resolution: {integrity: sha512-IVo0q5hN+SdmnYjleF2i23pkhXPOOXZSS0UpI9cVU+MaGNQmich4giU8nk4Ns4vaehoJIc4S0Iz+Qy2bvsFR5w==}
+  nitro-patcher@1.2.1:
+    resolution: {integrity: sha512-MQ+viLPtLyRo5luqjKcTx39FhTCbyTqszw0xz1QPjBC3ohwNEkGE1ynF+9eAxbDZiWVXCn+zbCj5Rx74eepGng==}
     engines: {node: '>=22'}
     hasBin: true
 
-  node-forge@1.4.2:
-    resolution: {integrity: sha512-rRtAR5XLJ8gCKd9du4qrKAsgCG1ObGP4gLeNJMa4vYSeq4bmBMOJk5IHkrviBV0q7uoAJlVd8HEQYQSVUb4FGQ==}
+  node-forge@1.7.0:
+    resolution: {integrity: sha512-eE8X2Vwr9PRJiSjqY5fNwHJDOd5YWiCYv9x72Ur0NnK5NtqfMdgoKePqTZLgz59fOwdEzM/a/S9IK83AXN08XQ==}
     engines: {node: '>= 6.13.0'}
 
   node-releases@2.0.72:
@@ -4198,7 +4198,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  fflate@0.8.3: {}
+  fflate@0.8.4: {}
 
   file-entry-cache@11.1.7:
     dependencies:
@@ -4918,15 +4918,15 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  nitro-patcher@1.2.0:
+  nitro-patcher@1.2.1:
     dependencies:
       '@xzonn/xdelta3-wasm': 1.1.2
-      fflate: 0.8.3
+      fflate: 0.8.4
       iconv-lite: 0.7.3
       markdansi: 0.3.3
-      node-forge: 1.4.2
+      node-forge: 1.7.0
 
-  node-forge@1.4.2: {}
+  node-forge@1.7.0: {}
 
   node-releases@2.0.72: {}
 
